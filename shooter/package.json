@@ -1,0 +1,16 @@
+{
+  "name": "zona-vohnyu",
+  "version": "1.0.0",
+  "description": "ЗОНА ВОГНЮ — командний 3D-шутер у браузері (Three.js)",
+  "main": "index.js",
+  "scripts": {
+    "build": "sh build.sh && cp dist/index.html index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}

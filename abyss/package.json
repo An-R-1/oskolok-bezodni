@@ -1,0 +1,16 @@
+{
+  "name": "oskolok-bezodni",
+  "version": "1.0.0",
+  "description": "Осколок Безодні — 3D survival action-RPG у браузері (Three.js)",
+  "main": "index.js",
+  "scripts": {
+    "build": "sh build.sh && cp dist/index.html index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}
