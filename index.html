@@ -11,10 +11,13 @@ html,body{margin:0;min-height:100%;background:#0b0d10;color:var(--ink);font-fami
 body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 16px;background:radial-gradient(ellipse at 50% 0%,#1d222b 0,#0b0d10 65%)}
 h1{margin:0 0 6px;font-size:clamp(28px,6vw,52px);letter-spacing:.08em;text-align:center}
 p.sub{margin:0 0 32px;opacity:.65;text-align:center}
-.cards{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;max-width:900px}
+.cards{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;max-width:1260px}
 a.card{display:block;width:min(100%,380px);padding:28px 26px 24px;border-radius:14px;color:var(--ink);text-decoration:none;border:1px solid rgba(255,255,255,.12);transition:transform .15s,border-color .15s,filter .15s}
 a.card:hover{transform:translateY(-4px);filter:brightness(1.15)}
 a.shooter{background:linear-gradient(160deg,#3a1410,#14161c 60%);border-bottom:4px solid #c8402f}
+a.island{background:linear-gradient(160deg,#17384a,#101418 60%);border-bottom:4px solid #6fb7d6}
+a.neon{background:linear-gradient(160deg,#4a1240,#14101c 60%);border-bottom:4px solid #ff2e97}
+a.zombie{background:linear-gradient(160deg,#2c2f1a,#101210 60%);border-bottom:4px solid #b59a3c}
 a.abyss{background:linear-gradient(160deg,#1c2142,#101218 60%);border-bottom:4px solid #7a5cd6}
 .card h2{margin:0 0 6px;font-size:26px;letter-spacing:.05em}
 .card .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-bottom:12px}
@@ -25,8 +28,26 @@ footer{margin-top:36px;font-size:13px;opacity:.45;text-align:center}
 </head>
 <body>
 <h1>3D-ІГРИ</h1>
-<p class="sub">Грайте прямо в браузері — на ПК і на телефоні</p>
+<p class="sub">Грайте прямо в браузері, нічого не встановлюючи</p>
 <div class="cards">
+  <a class="card island" href="island/">
+    <div class="tag">Королівський бій</div>
+    <h2>ОСТРІВ</h2>
+    <p>32 бійці, парашут, зона, що звужується, машини та приціли до 8×. Другий режим: «FPV-фронт». Потрібні клавіатура й миша.</p>
+    <span class="go">Грати</span>
+  </a>
+  <a class="card neon" href="neon/">
+    <div class="tag">Відкрите місто</div>
+    <h2>НЕОНОВИЙ ПРИБІЙ ’86</h2>
+    <p>Приморське місто 1986 року: машини, радіо, поліція, гараж і три сюжетні завдання.</p>
+    <span class="go">Грати</span>
+  </a>
+  <a class="card zombie" href="zombie/">
+    <div class="tag">Прототип, етап 04</div>
+    <h2>ZOMBIESURVIVALFPS</h2>
+    <p>Нічне пострадянське місто, 1998 рік. Дійдіть з двору до укриття на ринку «Весна». Потрібні клавіатура й миша.</p>
+    <span class="go">Грати</span>
+  </a>
   <a class="card shooter" href="shooter/">
     <div class="tag">Командний 3D-шутер</div>
     <h2>ЗОНА ВОГНЮ</h2>
